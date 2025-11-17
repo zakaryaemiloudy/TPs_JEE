@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd" id="WebApp_ID" version="5.0">
+  <display-name>TP2_Servlets</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+  </welcome-file-list>
+  
+  <!-- Context parameters required by Exercise 2 -->
+  <context-param>
+    <description>le webmaster du site</description>
+    <param-name>webmaster</param-name>
+    <param-value>zakaryae</param-value>
+  </context-param>
+  <context-param>
+    <description>email du webmaster</description>
+    <param-name>email</param-name>
+    <param-value>zakaryae@example.com</param-value>
+  </context-param>
+
+  <!-- Servlet definitions and mappings for exercises -->
+  <servlet>
+    <servlet-name>SimpleServlet</servlet-name>
+    <servlet-class>com.example.tp2.SimpleServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SimpleServlet</servlet-name>
+    <url-pattern>/simple</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ContextServlet</servlet-name>
+    <servlet-class>com.example.tp2.ContextServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ContextServlet</servlet-name>
+    <url-pattern>/context</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>AddServlet</servlet-name>
+    <servlet-class>com.example.tp2.AddServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AddServlet</servlet-name>
+    <url-pattern>/add</url-pattern>
+  </servlet-mapping>
+  
+</web-app>
